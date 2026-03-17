@@ -9,3 +9,4 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # Restore environment
 uv sync
+sdfsdf
